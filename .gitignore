@@ -1,0 +1,9 @@
+# Nunca versione segredos, chaves fisicas, binarios ou arquivos de usuario
+src/AppSecret.cs
+secrets/
+dist/
+*.exe
+*.locked
+*.tmp.*
+# Mantem o README.md local fora do git; o GitHub exibe .github/README.md
+/README.md
